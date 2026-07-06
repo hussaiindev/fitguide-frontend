@@ -1,0 +1,38 @@
+/* Theme classes — toggled on <body> by ThemeContext */
+.light-theme {
+  background-color: #ffffff;
+  color: #1a1a2e;
+
+  --bg-soft: #f0efe8;
+  --bg-surface: #ffffff;
+  --text-muted: #666666;
+}
+.dark-theme {
+  background-color: #1a1a2e;
+  color: #f1f1f1;
+
+  --bg-soft: #14141c;
+  --bg-surface: #1c1c28;
+  --text-muted: #9a9aa5;
+}
+/* Alert banner — rendered by AlertContext */
+.alert.fitguide-alert {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  min-width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
